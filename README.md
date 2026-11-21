@@ -1,4 +1,4 @@
-# The Complexity of Minimum-Energy Strong Orientations
+# The Complexity of Minimum-Energy Strongly Connected Orientations
 
 Yitzchak Shmalo
 

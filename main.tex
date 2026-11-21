@@ -1,7 +1,7 @@
 \documentclass[11pt]{amsart}
 \usepackage{amsmath,amssymb,lmodern}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={The Complexity of Minimum-Energy Strong Orientations},pdfauthor={Yitzchak Shmalo}}
+\hypersetup{pdftitle={The Complexity of Minimum-Energy Strongly Connected Orientations},pdfauthor={Yitzchak Shmalo}}
 \newtheorem{thm}{Theorem}[section]
 \newtheorem{lem}[thm]{Lemma}
 \newtheorem{cor}[thm]{Corollary}
@@ -17,7 +17,7 @@
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\R}{\mathbb R}
 
-\title[Minimum-energy strong orientations]{The Complexity of Minimum-Energy Strong Orientations}
+\title[Minimum-energy strongly connected orientations]{The Complexity of Minimum-Energy Strongly Connected Orientations}
 \author[Yitzchak Shmalo]{Yitzchak Shmalo}
 \address{Einstein Institute of Mathematics, The Hebrew University of Jerusalem, Jerusalem, Israel}
 \email{yitzchak.shmalo@gmail.com}
@@ -41,7 +41,7 @@ For an orientation $D$ of $G$ let $d^{\mathrm{out}}_u$ and $d^{\mathrm{in}}_u$ b
 \[
 \mathcal E(D)=\langle f_D,\Delta f_D\rangle=\sum_{u\in V}f_D(u)\bigl(d^{\mathrm{out}}_u-d^{\mathrm{in}}_u\bigr),
 \]
-which does not depend on the choice of the solution $f_D$. By Robbins' theorem \cite{Robbins39}, $G$ has a strongly connected orientation, also called a strong orientation, exactly when it is bridgeless; write $\Emin(G)$ for the least energy of a strongly connected orientation of a bridgeless graph $G$ with $m$ edges. Amini expressed the squared covering radius of $\Lambda(G)$ as an affine function of $\Emin(G)$ \cite[Definition--Theorem~14]{Amini}; it equals $(m-\Emin(G))/4$ (Corollary~\ref{cor:radius}; the constant $1/2$ in \cite[Definition--Theorem~14]{Amini} should be $1/4$, see the remark after Corollary~\ref{cor:radius}). Amini wrote that the complexity of finding a strongly connected orientation of least energy is not known, and that he suspected it to be NP-hard \cite[\S4]{Amini}.
+which does not depend on the choice of the solution $f_D$. By Robbins' theorem \cite{Robbins39}, $G$ has a strongly connected orientation exactly when it is bridgeless; write $\Emin(G)$ for the least energy of a strongly connected orientation of a bridgeless graph $G$ with $m$ edges. Amini expressed the squared covering radius of $\Lambda(G)$ as an affine function of $\Emin(G)$ \cite[Definition--Theorem~14]{Amini}; it equals $(m-\Emin(G))/4$ (Corollary~\ref{cor:radius}). Amini wrote that the complexity of finding a strongly connected orientation of least energy is not known, and that he suspected it to be NP-hard \cite[\S4]{Amini}.
 
 A lattice $L\subset\Z^n$ is regular if the support of every nonzero vector contains the support of an elementary vector, a nonzero vector of $L$ with entries in $\{0,\pm1\}$ and minimal support. Dutour Sikiri\'c, Sch\"urmann and Vallentin \cite[Theorem~2]{DSV09} showed that the Voronoi cell of a regular lattice is the orthogonal projection of the cube $[-1/2,1/2]^n$ onto the span of $L$. They gave a formula for the covering radius of the lattice of integer cuts of a graph \cite[Proposition~3]{DSV09} and remarked after it that a combinatorial interpretation of the formula could lead to a proof that the covering radius problem is NP-hard. Their main theorem \cite[Theorem~1]{DSV09} is that counting the vertices of the Voronoi cell of a lattice of integer cuts is \#P-hard, through the bijection between these vertices and the acyclic orientations of the graph; the covering radius asks instead for the vertex of largest norm. For general lattices, Guruswami, Micciancio and Regev showed that approximating the covering radius within a factor $2$ is in AM \cite{GMR05}. Haviv and Regev showed that approximating it within some constant factor is $\Pi_2$-hard in the $\ell_p$ norm for every sufficiently large $p$ and for $p=\infty$ \cite{HR06}. Vallentin has shown that the covering radius problem for Euclidean lattices is complete for the second level of the polynomial hierarchy \cite{Vallentin26}.
 
