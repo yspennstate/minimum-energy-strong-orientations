@@ -1,5 +1,7 @@
 # The Complexity of Minimum-Energy Strongly Connected Orientations
 
+Zenodo: [doi:10.5281/zenodo.24448878](https://doi.org/10.5281/zenodo.24448878) (all versions).
+
 Yitzchak Shmalo
 
 For an orientation of a finite graph, let $\Delta$ be the graph Laplacian and let $f$ solve $\Delta
