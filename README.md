@@ -13,7 +13,7 @@ graphs that become a tree after one vertex is deleted. Hence deciding whether th
 of integer flows is at most a given rational number is coNP-complete, and the same holds for lattices of integer cuts.
 On graphs of bounded treewidth the least energy has a fully polynomial-time approximation scheme.
 
-`main.tex` and `main.pdf` are the paper. `check_triangle_ring.py` uses only Python's standard library and computes the
+`main.tex` and [`main.pdf`](main.pdf) are the paper. `check_triangle_ring.py` uses only Python's standard library and computes the
 values of Example 3.4 from the definition of the energy, in exact rational arithmetic:
 
     python check_triangle_ring.py
